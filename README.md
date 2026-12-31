@@ -40,8 +40,8 @@ sensors (lumbar spine and both legs/feet, 128 Hz).
 
 ## Gait events in ieeg/ (Oct 2026)
 The walking-task iEEG runs (task walk, walkws, walkint; 24 runs) have an `events.tsv` with the authors' walking, stop and
-freezing segments and the heel strike, toe off and midswing times of both feet (22,964 rows: 431 segments,
-22,533 gait events; code/fix-20261030_gait_events.py, report code/fix-20261030_gait_events_report.json).
+freezing segments and the heel strike, toe off and midswing times of both feet (22,942 rows: 431 segments,
+22,511 gait events; code/fix-20261030_gait_events.py, report code/fix-20261030_gait_events_report.json).
 - Sources: segments = `subjectdata.events_filt` hard-coded in the authors' `sub-XX-datafile.m`
   (github.com/PKlocke/SenseFOG-Documentation, commit b87df3f; copied with the artefact samples to
   code/fix-20261030_authors_timepoints.tsv); gait events = sourcedata `*_gaitfilt_cor.mat` (GaitEvents).
@@ -52,6 +52,8 @@ freezing segments and the heel strike, toe off and midswing times of both feet (
   offset artefact lies at (L - 1) / 1000 s and the IPG stimulation train in the EEG ends at the `M  1` sample + E (all 24
   runs, within about 0.2 s, the precision of the manual marks); the authors' midswing times fall on the gyroscope peaks
   of the same foot in the BIDS motion data (median 0.6-1.9 ms).
+- 22 gait events in 9 runs stood twice (same time, event and foot) and are kept once. The script does not do this, and its
+  report still counts them (22,964 rows).
 - Not written: gait events of the left foot of sub-15 task-walk (its midswing times do not match the left sensor on any
   of the tested time bases); 135 rows that fall outside the LFP run; sitting/standing runs (no events in the source);
   sub-10 (no BIDS ieeg run; the release holds only its pre-aligned files). Labels are kept as the authors wrote them:

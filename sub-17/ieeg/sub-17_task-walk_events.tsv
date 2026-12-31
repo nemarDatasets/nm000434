@@ -451,7 +451,6 @@ onset	duration	trial_type	foot	sample	source	datafile_index
 116.16	0	toe_off	left	29040	gaitfilt_cor	n/a
 116.526	0	midswing	left	29132	gaitfilt_cor	n/a
 116.737	0	heel_strike	left	29184	gaitfilt_cor	n/a
-116.737	0	heel_strike	left	29184	gaitfilt_cor	n/a
 119.312	0	toe_off	left	29828	gaitfilt_cor	n/a
 119.54	0	midswing	left	29885	gaitfilt_cor	n/a
 119.804	0	heel_strike	left	29951	gaitfilt_cor	n/a
@@ -1027,7 +1026,6 @@ onset	duration	trial_type	foot	sample	source	datafile_index
 237.536	0	toe_off	right	59384	gaitfilt_cor	n/a
 237.749	0	midswing	right	59437	gaitfilt_cor	n/a
 237.811	0	heel_strike	right	59453	gaitfilt_cor	n/a
-237.811	0	heel_strike	right	59453	gaitfilt_cor	n/a
 238.244	0	midswing	left	59561	gaitfilt_cor	n/a
 238.457	0	toe_off	left	59614	gaitfilt_cor	n/a
 238.544	0	toe_off	right	59636	gaitfilt_cor	n/a
@@ -1122,7 +1120,6 @@ onset	duration	trial_type	foot	sample	source	datafile_index
 267.366	0	midswing	left	66842	gaitfilt_cor	n/a
 267.385	0	toe_off	left	66846	gaitfilt_cor	n/a
 267.884	0	midswing	left	66971	gaitfilt_cor	n/a
-267.959	0	heel_strike	left	66990	gaitfilt_cor	n/a
 267.959	0	heel_strike	left	66990	gaitfilt_cor	n/a
 267.986	0	toe_off	left	66997	gaitfilt_cor	n/a
 268.449	0	midswing	left	67112	gaitfilt_cor	n/a

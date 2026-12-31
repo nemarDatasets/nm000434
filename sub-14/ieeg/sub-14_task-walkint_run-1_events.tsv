@@ -680,7 +680,6 @@ onset	duration	trial_type	foot	sample	source	datafile_index
 197.645	0	midswing	right	49411	gaitfilt_cor	n/a
 197.719	0	heel_strike	right	49430	gaitfilt_cor	n/a
 197.979	0	toe_off	left	49495	gaitfilt_cor	n/a
-197.979	0	toe_off	left	49495	gaitfilt_cor	n/a
 198.128	0	midswing	left	49532	gaitfilt_cor	n/a
 198.231	0	heel_strike	left	49558	gaitfilt_cor	n/a
 198.521	0	toe_off	right	49630	gaitfilt_cor	n/a
