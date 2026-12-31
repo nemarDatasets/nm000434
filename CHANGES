@@ -1,2 +1,7 @@
+1.0.2 2026-10-30
+
+  - Add walking, stop, freezing and gait events to the walking runs
+  - 22 gait events that stood twice are kept once.
+
 1.0.0 2026-10-08
   - BIDS conversion of Mendeley Data doi:10.17632/c9ckcvjxc7.1 for NEMAR.
